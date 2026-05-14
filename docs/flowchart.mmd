@@ -1,0 +1,10 @@
+flowchart TD
+  Start[Start] --> Upload[Upload Image]
+  Upload --> Gaussian[Add Gaussian Noise]
+  Upload --> SaltPepper[Add Salt & Pepper Noise]
+  Gaussian --> Filters[Apply Filters]
+  SaltPepper --> Filters
+  Filters --> Metrics[Compute Metrics]
+  Metrics --> Display[Display Results]
+  Display --> Save[Save Output Images]
+  Save --> End[End]

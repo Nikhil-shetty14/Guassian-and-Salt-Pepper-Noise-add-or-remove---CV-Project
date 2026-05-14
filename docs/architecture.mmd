@@ -1,0 +1,9 @@
+flowchart LR
+  UI[Streamlit UI] --> Noise[Noise Module]
+  UI --> Filters[Filter Module]
+  UI --> Metrics[Metrics Module]
+  UI --> Storage[Output Storage]
+  Noise --> Filters
+  Filters --> Metrics
+  Metrics --> UI
+  UI --> Storage
