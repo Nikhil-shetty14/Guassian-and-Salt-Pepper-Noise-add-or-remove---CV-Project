@@ -1,4 +1,12 @@
 # Image Noise Addition and Removal
+<p align="center">
+  <img src="public\1.png"  />
+  <img src="public\2.png"  />
+  <img src="public\3.png"  />
+  <img src="public\4.png"  />
+  <img src="public\5.png"  />
+ 
+</p>
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.0+-red.svg)](https://streamlit.io/)
